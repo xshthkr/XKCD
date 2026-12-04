@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Home Advice</strong></h3>
-    <p>#3331</p>
-    <p>November 30, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/home_advice.png">
+    <h3><strong>Dark Water</strong></h3>
+    <p>#3332</p>
+    <p>December 2, 2026</p>
+    <img src="https://imgs.xkcd.com/comics/dark_water.png">
     <br></br>
-    <p><i>'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'</i></p>
+    <p><i>The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.</i></p>
 </div>
