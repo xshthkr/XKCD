@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Dark Water</strong></h3>
-    <p>#3332</p>
-    <p>December 2, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/dark_water.png">
+    <h3><strong>Canal Construction</strong></h3>
+    <p>#3333</p>
+    <p>December 4, 2026</p>
+    <img src="https://imgs.xkcd.com/comics/canal_construction.png">
     <br></br>
-    <p><i>The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.</i></p>
+    <p><i>It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.</i></p>
 </div>
