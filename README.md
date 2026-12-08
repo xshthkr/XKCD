@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Canal Construction</strong></h3>
-    <p>#3333</p>
-    <p>December 4, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/canal_construction.png">
+    <h3><strong>Metacleaner</strong></h3>
+    <p>#3334</p>
+    <p>December 7, 2026</p>
+    <img src="https://imgs.xkcd.com/comics/metacleaner.png">
     <br></br>
-    <p><i>It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.</i></p>
+    <p><i>UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.</i></p>
 </div>
