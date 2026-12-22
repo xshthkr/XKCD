@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Monthly</strong></h3>
-    <p>#3339</p>
-    <p>December 18, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/monthly.png">
+    <h3><strong>Landing Rockets</strong></h3>
+    <p>#3340</p>
+    <p>December 21, 2026</p>
+    <img src="https://imgs.xkcd.com/comics/landing_rockets.png">
     <br></br>
-    <p><i>I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!</i></p>
+    <p><i>It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.</i></p>
 </div>
