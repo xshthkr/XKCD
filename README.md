@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Observatory</strong></h3>
-    <p>#3341</p>
-    <p>December 23, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/observatory.png">
+    <h3><strong>Triple Slit Experiment</strong></h3>
+    <p>#3342</p>
+    <p>December 25, 2026</p>
+    <img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png">
     <br></br>
-    <p><i>And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.</i></p>
+    <p><i>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</i></p>
 </div>
