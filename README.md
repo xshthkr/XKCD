@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Triple Slit Experiment</strong></h3>
-    <p>#3342</p>
-    <p>December 25, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/triple_slit_experiment.png">
+    <h3><strong>Leap Seconds</strong></h3>
+    <p>#3343</p>
+    <p>December 28, 2026</p>
+    <img src="https://imgs.xkcd.com/comics/leap_seconds.png">
     <br></br>
-    <p><i>Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.</i></p>
+    <p><i>Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.</i></p>
 </div>
