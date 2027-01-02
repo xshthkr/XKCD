@@ -7,10 +7,10 @@
 <p align="center"><i>Dynamically updated and generated every midnight UTC</i></p>
 <hr>
 <div align="center">
-    <h3><strong>Full Control</strong></h3>
-    <p>#3344</p>
-    <p>December 30, 2026</p>
-    <img src="https://imgs.xkcd.com/comics/full_control.png">
+    <h3><strong>Cover</strong></h3>
+    <p>#3345</p>
+    <p>January 1, 2027</p>
+    <img src="https://imgs.xkcd.com/comics/cover.png">
     <br></br>
-    <p><i>Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.</i></p>
+    <p><i>You CAN generally judge the amount of Sonic the Hedgehog erotic fanfiction in a book by its cover, although the exceptions to that rule are probably all pretty fun.</i></p>
 </div>
